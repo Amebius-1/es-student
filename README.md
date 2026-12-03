@@ -52,3 +52,8 @@
 - [![check-2-3-8](https://github.com/Amebius-1/es-student/actions/workflows/check-2-3-8.yml/badge.svg)](https://github.com/Amebius-1/es-student/actions/workflows/check-2-3-8.yml)
 - [![check-2-3-9](https://github.com/Amebius-1/es-student/actions/workflows/check-2-3-9.yml/badge.svg)](https://github.com/Amebius-1/es-student/actions/workflows/check-2-3-9.yml)
 - [![check-2-3-9d](https://github.com/Amebius-1/es-student/actions/workflows/check-2-3-9d.yml/badge.svg)](https://github.com/Amebius-1/es-student/actions/workflows/check-2-3-9d.yml)
+
+## Модуль 3
+
+### Занятие 3.1
+- [![check-3-1-1](https://github.com/Amebius-1/es-student/actions/workflows/check-3-1-1.yml/badge.svg)](https://github.com/Amebius-1/es-student/actions/workflows/check-3-1-1.yml)
