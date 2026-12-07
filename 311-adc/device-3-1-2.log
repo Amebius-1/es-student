@@ -1,0 +1,46 @@
+задание: 3.1.2
+проект: 311-adc
+устройство: 2e8a:000a
+серийный номер: 504446728835BE1C
+порт: COM4
+начало: 2026-12-07T23:24:15
+   0.000 --> 
+   0.554 --> help
+   0.555 <-- help
+   0.555 <-- help             list of commands
+   0.555 <-- info             device passport
+   0.555 <-- uptime           time since reset
+   0.555 <-- led_enable       turn led on
+   0.555 <-- led_disable      turn led off
+   0.555 <-- led_blink        turn led blink
+   0.555 <-- led_period       set blink period: led_period <period_ms>
+   0.555 <-- button           button state and press count
+   0.555 <-- pi_start         start pi calculation: pi_start [<terms>]
+   0.555 <-- pi               pi calculation result or status
+   0.556 <-- profiling        print stopwatch results
+   0.556 <-- profiling_reset  reset stopwatch results
+   0.616 <-- get_voltage      voltage on GP26, ADC input 0
+   0.616 <-- get_temp         chip temperature, degrees Celsius
+   1.599 --> info
+   1.662 <-- info
+   1.662 <-- name: es-adc
+   1.662 <-- version: 1.0.0
+   1.662 <-- project: 311-adc
+   1.662 <-- repo: https://github.com/Amebius-1/es-student
+   1.662 <-- board: pico
+   1.662 <-- serial: 504446728835BE1C
+   1.662 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.662 <-- pico-sdk: 2.3.0
+   2.644 --> get_temp
+   2.706 <-- get_temp
+   2.706 <-- temp: 23.9 C
+   3.689 --> get_temp
+   3.751 <-- get_temp
+   3.751 <-- temp: 24.8 C
+   4.741 --> get_temp
+   4.801 <-- get_temp
+   4.801 <-- temp: 24.8 C
+   5.797 --> get_voltage
+   5.859 <-- get_voltage
+   5.859 <-- voltage: 0.578 V
+итог: отправлено кадров 7, принято строк 32

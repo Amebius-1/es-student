@@ -57,3 +57,4 @@
 
 ### Занятие 3.1
 - [![check-3-1-1](https://github.com/Amebius-1/es-student/actions/workflows/check-3-1-1.yml/badge.svg)](https://github.com/Amebius-1/es-student/actions/workflows/check-3-1-1.yml)
+- [![check-3-1-2](https://github.com/Amebius-1/es-student/actions/workflows/check-3-1-2.yml/badge.svg)](https://github.com/Amebius-1/es-student/actions/workflows/check-3-1-2.yml)
